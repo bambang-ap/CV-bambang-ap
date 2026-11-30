@@ -52,6 +52,8 @@ React Native & TypeScript engineer with 10 years of experience across fintech, b
 - Implemented reusable, responsive React Native components from Figma designs.
 - Integrated REST APIs with TypeScript, React Query, and Redux Toolkit.
 
+<h3 class="new-page">Fullstack Developer (Freelance) — PT. Indoheat Metal Inti</h3>
+
 ### Fullstack Developer (Freelance) — PT. Indoheat Metal Inti
 
 *May 2023 – Dec 2024*
@@ -59,9 +61,7 @@ React Native & TypeScript engineer with 10 years of experience across fintech, b
 - Built an inventory system covering PO creation, incoming and outgoing delivery notes (Surat Jalan Masuk/Keluar), and stock tracking.
 - Stack: Next.js, tRPC, Zod, Sequelize, PostgreSQL.
 
-<h3 class="new-page">Mobile Engineer II — Flash Coffee</h3>
-
-*PT. Sembilan Puluh Enam Derajat · Nov 2021 – May 2023*
+### PT. Sembilan Puluh Enam Derajat · Nov 2021 – May 2023
 
 - Built the **Barista App**: real-time order tracking and status updates for customer orders.
 - Built the **POS App**: in-store ordering, receipt generation, and inventory updates per transaction.
