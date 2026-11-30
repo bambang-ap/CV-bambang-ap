@@ -9,7 +9,7 @@ pdf_options:
 
 **Frontend Engineer (React · Next.js · TypeScript)**
 
-<adhyt.scott@gmail.com> · Karawang, West Java (remote)<br>[github.com/bambang-ap](https://github.com/bambang-ap) · [linkedin.com/in/bambang-ap](https://linkedin.com/in/bambang-ap) · [portfolio/demo link]
+<adhyt.scott@gmail.com> · Karawang, West Java (remote)<br>[github.com/bambang-ap](https://github.com/bambang-ap) · [linkedin.com/in/bambang-ap](https://linkedin.com/in/bambang-ap)
 
 ## Summary
 
