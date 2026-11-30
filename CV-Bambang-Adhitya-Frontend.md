@@ -28,9 +28,14 @@ Software engineer with 10 years of experience, specializing in React and TypeScr
 
 <div class="timeline">
 
-### Career Break — Mar 2026 – Present
+### Senior React Native Developer — XLSmart Project: Modula
 
-Family focus and community digitalization work (see *Community Work* below).
+*PT. Innovatz - May 2026 – October 2026*
+
+- Contributed to the enhancement of a JSON-driven React Native rendering system, translating CMS-generated templates into dynamic native UI components.
+- Designed and refined component registration, template interpretation, and property transformation mechanisms.
+- Defined JSON-driven event-action workflows, supporting sequential execution and dynamic component interactions.
+- Leveraged AI-assisted development and prompt engineering to guide implementation, validate generated code, identify issues, and iteratively refine features.
 
 ### Frontend Developer — Kacamatamoo
 
