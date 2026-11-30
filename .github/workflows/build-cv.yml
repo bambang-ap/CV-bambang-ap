@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 jobs:
   build:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
@@ -18,11 +18,11 @@ jobs:
 
       - name: Generate PDFs
         run: |
-          npm run build -- --launch-oprions '{"args":["--no-sandbox"]}'
-          npm run build:fe -- --launch-oprions '{"args":["--no-sandbox"]}'
+          npm run build -- --launch-options '{"args":["--no-sandbox"]}'
+          npm run build:fe -- --launch-options '{"args":["--no-sandbox"]}'
 
       - uses: actions/upload-artifact@v4
-      - with:
+        with:
           name: cv-pdf
           path: "*.pdf"
           retention-days: 30
