@@ -52,7 +52,7 @@ React Native & TypeScript engineer with 10 years of experience across fintech, b
 - Implemented reusable, responsive React Native components from Figma designs.
 - Integrated REST APIs with TypeScript, React Query, and Redux Toolkit.
 
-<h3 class="new-page">Fullstack Developer (Freelance) — PT. Indoheat Metal Inti</h3>
+<h3 class="new-page"></h3>
 
 ### Fullstack Developer (Freelance) — PT. Indoheat Metal Inti
 
