@@ -7,13 +7,13 @@ pdf_options:
 
 # Bambang Adhitya
 
-**Frontend Engineer (React · Next.js · TypeScript)**
+**Frontend Engineer (React · Next.js · TypeScript) | AI-Assisted Development**
 
-<adhyt.scott@gmail.com> · Karawang, West Java (remote)<br>[github.com/bambang-ap](https://github.com/bambang-ap) · [linkedin.com/in/bambang-ap](https://linkedin.com/in/bambang-ap)
+<adhyt.scott@gmail.com> · Karawang, West Java (open to Jakarta/remote)<br>[github.com/bambang-ap](https://github.com/bambang-ap) · [linkedin.com/in/bambang-ap](https://linkedin.com/in/bambang-ap)
 
 ## Summary
 
-Software engineer with 10 years of experience, specializing in React and TypeScript across web and mobile (React Native), with Next.js for fullstack projects. Has built products for banking, fintech, and F&B. Turns Figma designs into reusable, responsive UI, integrates REST APIs, and manages state with React Query, Zustand, and Redux Toolkit. Experienced shipping complete products alone or in small teams, from requirements to production.
+Software engineer with 10 years of experience across fintech, banking, and F&B. Skilled in AI-assisted development and prompt engineering, using AI tools to accelerate coding, build features, and improve software quality. Experienced in building AI-powered chatbot and product recommendation features for CIMB Niaga's OCTOSmart. Comfortable across the stack, including Node.js, Next.js, and PostgreSQL.
 
 ## Skills
 
