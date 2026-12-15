@@ -13,13 +13,14 @@ pdf_options:
 
 ## Summary
 
-Software engineer with 10 years of experience across fintech, banking, and F&B. Skilled in AI-assisted development and prompt engineering, using AI tools to accelerate coding, build features, and improve software quality. Experienced in building AI-powered chatbot and product recommendation features for CIMB Niaga's OCTOSmart. Comfortable across the stack, including Node.js, Next.js, and PostgreSQL.
+Software engineer with 10 years of experience across fintech, banking, and F&B. Skilled in **AI-assisted development** and **prompt engineering**, using AI tools to accelerate coding, build features, and improve software quality. Experienced in building **AI-powered chatbot** and product recommendation features for CIMB Niaga's OCTOSmart. Comfortable across the stack, including Node.js, **Next.js**, and PostgreSQL.
 
 ## Skills
 
 - **Frontend:** React, Next.js, TypeScript, HTML, CSS, Tailwind CSS, responsive and mobile-first UI
 - **State & data:** React Query, Zustand, Redux Toolkit, Context API, Axios, REST API integration
 - **Design to code:** Figma-to-UI implementation, reusable component libraries
+- **AI & Development:** AI-assisted coding, Prompt Engineering, AI Coding Agents, AI-generated Code Review & Validation
 - **Backend & data:** Node.js, tRPC, Zod, Sequelize, PostgreSQL
 - **Testing & tooling:** Jest, Git
 - **Mobile:** React Native, NativeWind

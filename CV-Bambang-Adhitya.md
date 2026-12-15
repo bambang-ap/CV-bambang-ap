@@ -13,13 +13,14 @@ pdf_options:
 
 ## Summary
 
-Senior React Native & TypeScript engineer with 10 years of experience across fintech, banking, and F&B. Skilled in AI-assisted development and prompt engineering, using AI tools to accelerate coding, build features, and improve software quality. Experienced in building AI-powered chatbot and product recommendation features for CIMB Niaga's OCTOSmart. Comfortable across the stack, including Node.js, Next.js, and PostgreSQL.
+Software engineer with 10 years of experience across fintech, banking, and F&B. Skilled in **AI-assisted development** and **prompt engineering**, using AI tools to accelerate coding, build features, and improve software quality. Experienced in building **AI-powered chatbot** and product recommendation features for CIMB Niaga's OCTOSmart. Comfortable across the stack, including Node.js, **Next.js**, and PostgreSQL.
 
 ## Skills
 
 - **Mobile:** React Native, TypeScript, NativeWind/Tailwind, Firebase, OneSignal, Jest
 - **State & data:** React Query, Redux Toolkit, Zustand, Recoil, Context API, Axios
 - **Web & backend:** React, Next.js, Node.js, tRPC, Zod, Sequelize, PostgreSQL
+- **AI & Development:** AI-assisted coding, Prompt Engineering, AI Coding Agents, AI-generated Code Review & Validation
 - **Other:** REST API integration, Figma-to-UI implementation, Ionic/AngularJS (legacy)
 
 ## Experience
